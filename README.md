@@ -18,45 +18,87 @@ TECH STACK & ARCHITECTURE
 * API Website URL: https://www.themoviedb.org/
 
 
-PROJECT DIRECTORY STRUCTURE
+DIRECTORY STRUCTURE
 ---------------------------
+```
 mobdevt-finals/
-├── README.md
-├── build.gradle.kts
-├── gradle.properties
-├── gradlew
-├── gradlew.bat
-├── settings.gradle.kts
-├── app/
-│   ├── build.gradle.kts
-│   └── src/
-│       ├── androidTest/
-│       │   └── java/com/example/myapplication/
-│       │       └── ExampleInstrumentedTest.kt
-│       ├── main/
-│       │   ├── AndroidManifest.xml
-│       │   ├── java/com/example/myapplication/
-│       │   │   ├── MainActivity.kt              # App entry point
-│       │   │   ├── data/
-│       │   │   │   ├── MovieApiService.kt       # Retrofit API endpoints
-│       │   │   │   ├── MovieModel.kt            # Data models for TMDB JSON
-│       │   │   │   ├── MovieRepository.kt       # Data handling & abstraction
-│       │   │   │   └── RetrofitInstance.kt      # Retrofit client setup
-│       │   │   └── ui/
-│       │   │       ├── MovieScreens.kt          # Jetpack Compose UI screens
-│       │   │       ├── MovieViewModel.kt        # State management & UI logic
-│       │   │       └── theme/                   # App typography, colors, & theme
-│       │   ├── keepRules/
-│       │   │   └── rules.keep
-│       │   └── res/                             # Drawables, icons, strings, & XML
-│       └── test/
-│           └── java/com/example/myapplication/
-│               └── ExampleUnitTest.kt
-└── gradle/
-    ├── gradle-daemon-jvm.properties
-    ├── libs.versions.toml
-    └── wrapper/
-        └── gradle-wrapper.properties
+    ├── README.md
+    ├── build.gradle.kts
+    ├── gradle.properties
+    ├── gradlew
+    ├── gradlew.bat
+    ├── settings.gradle.kts
+    ├── app/
+    │   ├── build.gradle.kts
+    │   └── src/
+    │       ├── androidTest/
+    │       │   └── java/
+    │       │       └── com/
+    │       │           └── example/
+    │       │               └── myapplication/
+    │       │                   └── ExampleInstrumentedTest.kt
+    │       ├── main/
+    │       │   ├── AndroidManifest.xml
+    │       │   ├── java/
+    │       │   │   └── com/
+    │       │   │       └── example/
+    │       │   │           └── myapplication/
+    │       │   │               ├── MainActivity.kt                # App entry point
+    │       │   │               ├── data/
+    │       │   │               │   ├── MovieApiService.kt         # Retrofit API endpoints
+    │       │   │               │   ├── MovieModel.kt              # Data models for TMDB JSON
+    │       │   │               │   ├── MovieRepository.kt         # Data handling & abstraction
+    │       │   │               │   └── RetrofitInstance.kt        # Retrofit client setup
+    │       │   │               └── ui/
+    │       │   │                   ├── MovieScreens.kt            # Jetpack Compose UI screens
+    │       │   │                   ├── MovieViewModel.kt          # State management & UI logic
+    │       │   │                   └── theme/                     # App typography, colors, & theme
+    │       │   │                       ├── Color.kt
+    │       │   │                       ├── Theme.kt
+    │       │   │                       └── Type.kt
+    │       │   ├── keepRules/
+    │       │   │   └── rules.keep
+    │       │   └── res/                                           # Drawables, icons, strings, & XML
+    │       │       ├── drawable/
+    │       │       │   ├── ic_launcher_background.xml
+    │       │       │   └── ic_launcher_foreground.xml
+    │       │       ├── mipmap-anydpi-v26/
+    │       │       │   ├── ic_launcher.xml
+    │       │       │   └── ic_launcher_round.xml
+    │       │       ├── mipmap-hdpi/
+    │       │       │   ├── ic_launcher.webp
+    │       │       │   └── ic_launcher_round.webp
+    │       │       ├── mipmap-mdpi/
+    │       │       │   ├── ic_launcher.webp
+    │       │       │   └── ic_launcher_round.webp
+    │       │       ├── mipmap-xhdpi/
+    │       │       │   ├── ic_launcher.webp
+    │       │       │   └── ic_launcher_round.webp
+    │       │       ├── mipmap-xxhdpi/
+    │       │       │   ├── ic_launcher.webp
+    │       │       │   └── ic_launcher_round.webp
+    │       │       ├── mipmap-xxxhdpi/
+    │       │       │   ├── ic_launcher.webp
+    │       │       │   └── ic_launcher_round.webp
+    │       │       ├── values/
+    │       │       │   ├── colors.xml
+    │       │       │   ├── strings.xml
+    │       │       │   └── themes.xml
+    │       │       └── xml/
+    │       │           ├── backup_rules.xml
+    │       │           └── data_extraction_rules.xml
+    │       └── test/
+    │           └── java/
+    │               └── com/
+    │                   └── example/
+    │                       └── myapplication/
+    │                           └── ExampleUnitTest.kt
+    └── gradle/
+        ├── gradle-daemon-jvm.properties
+        ├── libs.versions.toml
+        └── wrapper/
+            └── gradle-wrapper.properties
+```
 
 SETUP & INSTALLATION
 --------------------
@@ -79,3 +121,5 @@ CREDITS & NOTES
 * Data Attribution: This product uses the TMDB API but is not endorsed or 
   certified by TMDB.
 API Name: TMDB API
+
+[![Architecture diagram of bianananvl/mobdevt-finals](https://gitdiagram.com/bianananvl/mobdevt-finals/diagram.png)](https://gitdiagram.com/bianananvl/mobdevt-finals?utm_source=readme&utm_medium=picture)
