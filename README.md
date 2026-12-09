@@ -1,7 +1,6 @@
-================================================================================
-                                  CINESEARCH
-                 Mobile Development (MOBDEVT) Finals Project
-================================================================================
+=
+CINESEARCH - Mobile Development (MOBDEVT) Finals Project
+=
 
 OVERVIEW
 --------
