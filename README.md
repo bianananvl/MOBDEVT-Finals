@@ -1,4 +1,3 @@
-=
 CINESEARCH - Mobile Development (MOBDEVT) Finals Project
 =
 
